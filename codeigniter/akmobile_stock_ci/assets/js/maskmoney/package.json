@@ -44,6 +44,6 @@
   "license": "MIT",
   "scripts": {
     "test": "grunt test --verbose",
-    "build": "grunt"
+    "build": "node init && grunt"
   }
 }
